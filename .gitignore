@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local overrides
+appsettings.Local.json
+appsettings.Development.json
+
+# Project-local Claude Code instructions
+CLAUDE.md
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
